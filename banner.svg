@@ -1,7 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Joshua | Web developer and creator</title><desc id="desc">A dark professional banner with magenta accents and orbit-inspired details.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101019"/><stop offset="1" stop-color="#22132d"/></linearGradient><linearGradient id="line"><stop stop-color="#ed49c8"/><stop offset="1" stop-color="#9b75ff"/></linearGradient></defs>
-<rect width="1200" height="360" rx="22" fill="url(#bg)"/>
-<circle cx="994" cy="174" r="125" fill="none" stroke="#ffffff" stroke-opacity=".09" stroke-width="2"/><circle cx="994" cy="174" r="84" fill="none" stroke="#ffffff" stroke-opacity=".13" stroke-width="2"/><ellipse cx="994" cy="174" rx="171" ry="48" transform="rotate(-28 994 174)" fill="none" stroke="url(#line)" stroke-width="3" opacity=".8"/><circle cx="1107" cy="83" r="7" fill="#ec54ce"/><circle cx="994" cy="174" r="14" fill="#ed49c8"/>
-<rect x="76" y="65" width="58" height="4" rx="2" fill="url(#line)"/><text x="76" y="115" fill="#e8a8dd" font-size="19" font-weight="600" letter-spacing="4" font-family="Arial,sans-serif">BUILD • CREATE • LEARN</text><text x="76" y="205" fill="#fff" font-size="82" font-weight="700" letter-spacing="-2" font-family="Arial,sans-serif">Hi, I'm Joshua.</text><text x="80" y="259" fill="#d6cddc" font-size="26" font-family="Arial,sans-serif">Web developer &amp; digital creator</text><text x="80" y="310" fill="#ad9cb4" font-size="17" letter-spacing="1" font-family="Arial,sans-serif">WEBSITES  /  APPS  /  EDUCATION</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Joshua Isreal — software developer and product builder</title>
+  <desc id="desc">A clean white banner with soft pink lines inspired by Joshua's portfolio.</desc>
+  <rect width="1200" height="390" rx="24" fill="#fffdfd"/>
+  <path d="M-80 154 C175 -10 260 42 506 177 S925 356 1285 167" fill="none" stroke="#edc1d3" stroke-width="2"/>
+  <path d="M-82 226 C175 62 264 113 513 247 S929 426 1286 237" fill="none" stroke="#f8e5ed" stroke-width="2"/>
+  <rect x="65" y="42" width="169" height="35" rx="17.5" fill="#f9edf2"/>
+  <text x="83" y="65" fill="#a44974" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1">THAT_TECHBOY</text>
+  <text x="64" y="163" fill="#211c20" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" letter-spacing="-2">Joshua Isreal<tspan fill="#b44e80">.</tspan></text>
+  <text x="68" y="212" fill="#665e62" font-family="Arial, Helvetica, sans-serif" font-size="24">Software developer &amp; product builder</text>
+  <text x="68" y="250" fill="#665e62" font-family="Arial, Helvetica, sans-serif" font-size="19">Building thoughtful digital experiences that matter.</text>
+  <rect x="68" y="295" width="199" height="42" rx="21" fill="#e9abc3"/>
+  <text x="92" y="322" fill="#30242b" font-family="Arial, Helvetica, sans-serif" font-size="16">joshuaisreal.com ↗</text>
 </svg>

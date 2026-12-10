@@ -1,38 +1,26 @@
-<p align="center">
-  <img src="./banner.svg" alt="Hi, I'm Joshua. Web developer and digital creator." width="100%" />
-</p>
+<a href="https://joshuaisreal.com"><img src="./banner.svg" alt="Joshua Isreal — software developer and product builder" width="100%" /></a>
 
-<p align="center">
-  <strong>Building useful digital experiences, one project at a time.</strong><br />
-  Web development · Apps · Online learning
-</p>
+I'm **Joshua Isreal**, a software developer, product builder and founder of **SiteOrbit**. I build websites, mobile apps and digital products, turning ideas into experiences people can use.
 
-<p align="center">
-  <a href="https://siteorbit.space"><strong>Explore SiteOrbit</strong></a> &nbsp; • &nbsp;
-  <a href="https://github.com/joshua00111?tab=repositories"><strong>View my repositories</strong></a>
-</p>
-
----
+[Explore my work](https://joshuaisreal.com/#work) &nbsp; · &nbsp; [Get in touch](https://joshuaisreal.com/#contact) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/that-techboy-540255332)
 
 ### A little about me
 
-I'm Joshua, a developer based in Nigeria. I build websites and apps and run **SiteOrbit**, an online learning academy focused on practical skills. I enjoy turning ideas into digital experiences people can actually use.
-
-### What I work with
-
-`HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; `React` &nbsp; `Tailwind CSS` &nbsp; `Vite`
+I'm a university student and creator interested in development, product, cybersecurity and AI. I enjoy building thoughtful digital experiences that make a difference.
 
 ### Selected work
 
-**[SiteOrbit](https://siteorbit.space)**  
-An online learning platform for people building practical tech and career skills.
+- **[SiteOrbit](https://siteorbit.space/)** — a learning and building ecosystem for practical tech skills.
+- **[The Honest Minutes](https://thehonestminutes.com.ng/)** — a cinematic website for a documentary storytelling platform.
+- **[Clarity in Love](https://clarityinlove.co/)** — an editorial home for relationship guidance and resources.
+- **[Nelson Portfolio](https://nelsongrapher.lovable.app/)** — a cinematic portfolio for a Lagos videographer.
 
-**[RONAMS](https://github.com/joshua00111/RONAMS)**  
-A multi-page website project exploring services, content and responsive layouts.
+[See more projects on my portfolio →](https://joshuaisreal.com/#work)
 
-**[Data science exploration](https://github.com/joshua00111/data-science-job-salary-prediction)**  
-A Jupyter notebook project exploring salary prediction.
+### Tools in my hands
+
+`React` · `TypeScript` · `Next.js` · `Node.js` · `Python` · `Tailwind CSS` · `PostgreSQL` · `Supabase` · `Git` · `Figma`
 
 ---
 
-<p align="center"><em>Always building. Always learning.</em></p>
+*Building thoughtful digital experiences that matter.*
