@@ -1,4 +1,4 @@
-<a href="https://joshuaisreal.com"><img src="./banner.svg" alt="Joshua Isreal — software developer and product builder" width="100%" /></a>
+<a href="https://joshuaisreal.com"><img src="https://raw.githubusercontent.com/joshua00111/joshua00111/2a9bfd5262b0cc544a61670b6420d510399ae08f/banner.svg" alt="Joshua Isreal — software developer and product builder" width="100%" /></a>
 
 I'm **Joshua Isreal**, a software developer, product builder and founder of **SiteOrbit**. I build websites, mobile apps and digital products, turning ideas into experiences people can use.
 
